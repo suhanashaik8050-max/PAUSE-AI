@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050a12">
+  <title>PAUSE AI — Stop. Think. Verify.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=20261205">
+</head>
+<body>
+<div class="grid-bg"></div><div class="glow glow-one"></div><div class="glow glow-two"></div>
+<header class="topbar">
+  <a class="brand" href="/"><span class="brand-symbol">Ⅱ</span><span>PAUSE<span class="brand-accent">.AI</span></span></a>
+  <div class="system-status"><span class="pulse"></span> SCAM DEFENCE SYSTEM <span class="version">BETA 1.0</span></div>
+</header>
+<main class="shell">
+  <section class="hero">
+    <div class="eyebrow"><span class="eyebrow-line"></span> FRAUD SHIELD / INTELLIGENCE INTERFACE</div>
+    <h1>Before you react.<br><em>Pause.</em> Then verify.</h1>
+    <p class="hero-copy">Scammers manufacture panic. PAUSE AI detects manipulation hiding in suspicious messages and call transcripts — before you act.</p>
+    <div class="steps"><span><b>01</b> PASTE</span><i></i><span><b>02</b> ANALYSE</span><i></i><span><b>03</b> PROTECT</span></div>
+  </section>
+
+  <section class="workspace">
+    <article class="panel input-panel">
+      <div class="panel-heading"><div><div class="micro">THREAT SCANNER / INPUT</div><h2>What did they send you?</h2></div><span class="secure">◈ SECURE SESSION</span></div>
+      <p class="muted">Paste a suspicious SMS, WhatsApp message, email, or call transcript. Remove personal details first.</p>
+      <div class="examples"><span class="micro">QUICK TEST</span><button class="sample" data-sample="police">Fake police</button><button class="sample" data-sample="bank">Bank alert</button><button class="sample" data-sample="job">Job offer</button></div>
+      <textarea id="message" maxlength="12000" rows="8" placeholder="Paste the suspicious message here...&#10;&#10;Example: Your bank account will be blocked in 10 minutes. Share your OTP to verify your identity." aria-label="Suspicious message"></textarea>
+      <div class="input-footer"><span id="count">0 / 12,000</span><button id="analyzeBtn" class="analyze-btn"><span class="btn-label">ANALYSE THREAT</span><span class="btn-arrow">↗</span></button></div>
+      <div class="privacy"><span>▣</span> Your text is sent to Gemini for analysis. Never paste passwords, OTPs, or full card details.</div>
+    </article>
+
+    <article class="panel result-panel">
+      <div class="panel-heading"><div><div class="micro">INTELLIGENCE / REPORT</div><h2>Threat assessment</h2></div><span class="report-id">REPORT / <b id="reportId">STANDBY</b></span></div>
+      <div id="emptyState" class="empty-state"><div class="radar"><div class="radar-ring"></div><div class="radar-ring ring-two"></div><div class="radar-sweep"></div><span>Ⅱ</span></div><h3>Standing by.</h3><p>Your analysis will appear here.<br>Don't let urgency make the decision for you.</p><div class="waiting-tag"><i></i> SYSTEM READY</div></div>
+      <div id="loadingState" class="loading-state hidden"><div class="scanner"><span></span></div><h3>Reading between the lines...</h3><p>Scanning for manipulation patterns</p><div class="loading-track"><i></i></div></div>
+      <div id="errorState" class="error-state hidden"></div>
+      <div id="report" class="report hidden">
+        <div class="risk-row"><div><div class="micro">DETECTED RISK</div><h3 id="riskLevel">HIGH</h3></div><div class="score"><strong id="riskScore">0</strong><span>/ 100<br>RISK SCORE</span></div></div>
+        <div class="meter"><span id="meterFill"></span></div>
+        <p id="summary" class="summary"></p>
+        <div class="section-label">MANIPULATION SIGNALS <span id="flagCount">0 FOUND</span></div>
+        <div id="flags" class="flags"></div>
+        <div class="section-label">WHAT TO DO NOW</div><ul id="actions" class="actions"></ul>
+        <div class="safe-reply"><div class="micro">SUGGESTED RESPONSE</div><p id="safeReply"></p><button id="copyReply" class="copy-btn">COPY RESPONSE ↗</button></div>
+        <button id="scanAgain" class="scan-again">↻ SCAN ANOTHER MESSAGE</button>
+      </div>
+    </article>
+  </section>
+  <section class="bottom-note"><div class="stop-icon">!</div><div><b>Real authorities will never ask you to transfer money to prove your innocence.</b><span>PAUSE AI is an awareness tool, not a replacement for official reporting or professional advice.</span></div></section>
+</main>
+<footer><span>PAUSE.AI © 2026</span><span>STOP THE PRESSURE. BREAK THE SCAM.</span></footer>
+<script src="{{ url_for('static', filename='js/script.js') }}?v=20261205"></script>
+</body></html>
